@@ -1,0 +1,5 @@
+{
+  "name": "Rappani Fancy Store",
+  "description": "Premium fancy items, stationery, and school essentials. Your one-stop shop for all creative and academic needs.",
+  "requestFramePermissions": ["camera"]
+}
